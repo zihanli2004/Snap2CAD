@@ -1,0 +1,46 @@
+# Publish only the application and its setup files.
+/*
+!/.gitignore
+!/README.md
+!/backend/
+!/frontend/
+!/docs/
+/docs/*
+!/docs/images/
+/docs/images/*
+!/docs/images/gallery.png
+!/docs/images/workbench.png
+/backend/tests/
+
+# Credentials and local settings
+.env
+.env.*
+!/.env.example
+.npmrc
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Runtime data and local tools
+data/
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
